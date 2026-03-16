@@ -26,8 +26,8 @@ A FastAPI-based backend for managing an e-commerce platform's admin operations, 
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/Hassibayub/ecom-backend-forsit.git
-cd e-commerce-admin-api
+git clone https://github.com/nexus-x6/Ecommerce-backend-forsit.git
+cd Ecommerce-backend-forsit
 ```
 
 2. Build and start the containers:
@@ -44,8 +44,8 @@ The application will be available at:
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/Hassibayub/ecom-backend-forsit.git
-cd e-commerce-admin-api
+git clone https://github.com/nexus-x6/Ecommerce-backend-forsit.git
+cd Ecommerce-backend-forsit
 ```
 
 2. Create and activate virtual environment:
